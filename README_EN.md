@@ -3,7 +3,7 @@
 > A spatial control deck for developers and professionals — route simulation, location simulation, navigation simulation, cadence simulation, virtual location, and NFC simulation.
 
 <p align="center">
-  <a href="https://www.kaillocation.xyz/">Download app</a>
+  <a href="https://www.kaillocation.com/">Download app</a>
   ·
   <a href="README.md">中文说明</a>
 </p>
@@ -32,7 +32,7 @@
 
 ## Download
 
-[app](https://www.kaillocation.xyz)
+[app](https://www.kaillocation.com)
 
 ---
 
@@ -85,7 +85,7 @@ Feature requests and feedback are welcome via issues.
 
 ## FAQ
 
-https://www.kaillocation.xyz/faq.html
+https://www.kaillocation.com/faq.html
 ---
 
 ## Contact
